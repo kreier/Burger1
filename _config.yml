@@ -1,0 +1,11 @@
+title: Burger1
+description: Multiplatform SwiftUI app for iOS and macOS to browse a menu of sandwiches and burgers.
+theme: jekyll-theme-cayman
+exclude:
+  - Burger1.xcodeproj
+  - Burger1Tests
+  - Burger1UITests
+  - .github
+  - .gitignore
+  - "*.swift"
+  - "*.entitlements"
